@@ -68,7 +68,7 @@ The preamble loads only packages already approved for the served kinds: XeLaTeX,
 
 Every PDF carries the Endleaf document-info credit: Creator, Producer and Keywords. The credit is not page text.
 
-The worked example has a title, an author line for the operator InkMirage / 衍跡 InkMirage, two sections, one subsection, a list, a table, and three figures (sysml-tikz, TikZ, circuitikz) with captions and `\ref`.
+The worked example has a title, an author line for the operator SysteMirage, two sections, one subsection, a list, a table, and three figures (sysml-tikz, TikZ, circuitikz) with captions and `\ref`.
 
 ## Common failures and fixes
 
