@@ -83,7 +83,7 @@ A documentShell TikZ picture body can use tikz-cd, forest, automata, mindmap, ti
 
 # zh-TW
 
-蝶頁經由需金鑰的 MCP 端點，把 Markdown 或 LaTeX（含 TikZ、電路、P&ID、圖表、化學與繁體中文）編成 PDF、HTML 或 DOCX，供 AI 代理與工具使用。蝶頁為 衍跡 InkMirage 之服務。如需協助，請寫信至 [support@inkmirage.xyz](mailto:support@inkmirage.xyz)。付費方案尚未開放。
+蝶頁經由需金鑰的 MCP 端點，把 Markdown 或 LaTeX（含 TikZ、電路、P&ID、圖表、化學與繁體中文）編成 PDF、HTML 或 DOCX，供 AI 代理與工具使用。蝶頁為 SysteMirage 之服務。如需協助，請寫信至 [support@inkmirage.xyz](mailto:support@inkmirage.xyz)。付費方案尚未開放。
 
 ## 可編排內容
 
